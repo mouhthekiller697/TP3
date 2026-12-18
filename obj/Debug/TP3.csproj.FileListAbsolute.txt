@@ -1,0 +1,81 @@
+C:\Users\Admin\Desktop\c#\TP3\bin\Debug\TP3.exe.config
+C:\Users\Admin\Desktop\c#\TP3\bin\Debug\TP3.exe
+C:\Users\Admin\Desktop\c#\TP3\bin\Debug\TP3.pdb
+C:\Users\Admin\Desktop\c#\TP3\obj\Debug\TP3.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\c#\TP3\obj\Debug\TP3.StudentModify.resources
+C:\Users\Admin\Desktop\c#\TP3\obj\Debug\TP3.FormInsert.resources
+C:\Users\Admin\Desktop\c#\TP3\obj\Debug\TP3.FormMain.resources
+C:\Users\Admin\Desktop\c#\TP3\obj\Debug\TP3.Properties.Resources.resources
+C:\Users\Admin\Desktop\c#\TP3\obj\Debug\TP3.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\c#\TP3\obj\Debug\TP3.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\c#\TP3\obj\Debug\TP3.exe
+C:\Users\Admin\Desktop\c#\TP3\obj\Debug\TP3.pdb
+C:\Users\Admin\Desktop\c#\TP3\obj\Debug\TP3.exe.config
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\obj\Debug\TP3.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\obj\Debug\TP3.exe.config
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\obj\Debug\TP3.StudentModify.resources
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\obj\Debug\TP3.FormInsert.resources
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\obj\Debug\TP3.FormMain.resources
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\obj\Debug\TP3.Properties.Resources.resources
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\obj\Debug\TP3.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\obj\Debug\TP3.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\obj\Debug\TP3.exe
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\obj\Debug\TP3.pdb
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\TP3.exe.config
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\TP3.exe
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\TP3.pdb
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\Npgsql.dll
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\System.Buffers.dll
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\System.Memory.dll
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\System.Text.Json.dll
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\System.ValueTuple.dll
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\Npgsql.xml
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\System.Buffers.xml
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\System.Memory.xml
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\System.Text.Json.xml
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\bin\Debug\System.ValueTuple.xml
+C:\Users\Admin\Desktop\c#\Copy sql\TP3\obj\Debug\TP3.csproj.Up2Date
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\TP3.exe.config
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\TP3.exe
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\TP3.pdb
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\Npgsql.dll
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\System.Buffers.dll
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\System.Memory.dll
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\System.Numerics.Vectors.dll
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\System.Text.Encodings.Web.dll
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\System.Text.Json.dll
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\System.Threading.Tasks.Extensions.dll
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\System.ValueTuple.dll
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\Npgsql.xml
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\System.Buffers.xml
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\System.Memory.xml
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\System.Numerics.Vectors.xml
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\System.Text.Encodings.Web.xml
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\System.Text.Json.xml
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\System.Threading.Tasks.Extensions.xml
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\bin\Debug\System.ValueTuple.xml
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\obj\Debug\TP3.csproj.AssemblyReference.cache
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\obj\Debug\TP3.exe.config
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\obj\Debug\TP3.StudentModify.resources
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\obj\Debug\TP3.FormInsert.resources
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\obj\Debug\TP3.FormMain.resources
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\obj\Debug\TP3.Properties.Resources.resources
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\obj\Debug\TP3.csproj.GenerateResource.cache
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\obj\Debug\TP3.csproj.CoreCompileInputs.cache
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\obj\Debug\TP3.csproj.Up2Date
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\obj\Debug\TP3.exe
+I:\job\C#_TP\repos\TP4 (TP3 Copy sql)\TP3\obj\Debug\TP3.pdb
